@@ -11,11 +11,11 @@ public class Main {
 public static void main(String[] args) {
 	 
 ApplicationContext ioc = new ClassPathXmlApplicationContext("application-context.xml");
-Employee bean = ioc.getBean("emp1",Employee.class);	
-System.out.println(bean);	
-System.out.println("EMP2.............................");
-Employee bean2 = ioc.getBean("emp2",Employee.class);	
-System.out.println(bean2);	
+Employee bean1 = ioc.getBean("emp1",Employee.class);	
+System.out.println(bean1);	
+//System.out.println("EMP2.............................");
+//Employee bean2 = ioc.getBean("emp2",Employee.class);	
+//System.out.println(bean2);	
 // 
 //lombook use krenge
 //Address add1  = new Address("Delhi","UP");

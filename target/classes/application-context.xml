@@ -18,62 +18,87 @@
 <property name="name" value="Vishal"/>
 <property name="gender" value="Male"/>
 <property name="address" ref= "add1"/>
-<!-- agr hmein ek bean ki dependency ek dependent obj ko inject krana ho 
-dusre obj m toh use joga ref kiword aik attribute h  kiska property tag k andr he ata hai  	
-baaki string or primitive k case m  value use hoga 	
-kikki inke andr value rkhni hiti h
-address ek dependent obj hai toh uske andr chahiye refrense ref means address
-toh hmne de diya ek address ad1 ka 
-add1 kiya ek refrence var hi toh hoga  	
--->
+
+<!-- yaha pr depency ko inject krayenge map.list , set ko
+-->	
+<property name="list">  
+<list>  
+<value>10</value>
+<value>20</value>
+<value>3310</value>
+<value>10</value>
+<value>60</value>
+<value>89</value>
+</list>
+
+</property>	
+	<property name="set">      
+	<set>
+	<value>67</value>
+	<value>37</value>
+	<value>47</value>
+	<value>667</value>
+	<value>67</value>
+	<value>6</value>
+	<!-- 
+	set unique rkhta hai duplicate allow nhi krta hai or order preserve nhi krta h	
+		
+	-->
+	
+	
+	</set>
+	
+	
+	</property>
+	<property name="map"> 
+	<map>
+	<!--
+	map thoda alg becoz isme key value h	
+	map k andr store hoti h entry toh entry nam ka tag store hoga 	
+	entry m key ..key hmne integer type ki rkhi thi or yhi pr bhi value naam koa hoga  	
+	ye same bhi chlega bt key unique honi chahiye 
+	duplicate dalenge to pichli wali overrode ho jygi
+	
+	-->
+<entry key= "1" value= "one"></entry>
+<entry key= "2" value= "TO"></entry>
+<entry key= "1" value= "ONE"></entry>
+<entry key= "3" value= "THREE"></entry>
+<entry key= "5" value= "FOR"></entry>
+
+
+
+	
+	
+	
+	
+	
+	
+	
+	</map>
+	
+	
+	
+	
+	
+	</property>
 
 
 </bean>
 
 
 
-<!-- is case m setid,genfder,name inhe na prin krke hm parameterized constructor ko call krna chahte-->
-<!-- toh uske liye property tag htakr use krenge constructor-args-->
-<!-- phla output property-->
-<!--Employee.setId()
-Employee.setName()
-Employee.setGender()
- -->
+
  <bean name="add1" class="com.learning.entity.Address">
  <property name="city" value= "Noida"/>
  <property name="state" value= "UP"/>
  
  
- </bean>
- 
- <bean name="add2" class="com.learning.entity.Address">
- <constructor-arg name="city" value= "Delhi"/>
- <constructor-arg name="state" value= "DL"/>
- 
- 
- </bean>
- 
- 
-
-
-<bean name="emp2" class="com.learning.entity.Employee">
-
-<constructor-arg name="id" value="112"/>
-<constructor-arg name="name" value="Bharosa"/>
-<constructor-arg name="gender" value="Male"/>
-<constructor-arg name="address" ref="add2"/>
-
-
-<!--contrutor arg se output se setID,GENDER NAME NHI ayenge sequence matter krta h -->
-<!-- cons-args k through dependency injetion krana h toh-->
-
-
-
-
-
-
-
-
-
 </bean>
+
+
+
+
+ 
 </beans>
+ 
